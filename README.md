@@ -1,4 +1,19 @@
-# FaceWinUnlock-Tauri
+<div align="center">
+
+<img src="UI/public/logo.png" width="110" alt="Logo" />
+
+# FaceWinUnlock-Tauri（0.4.x 修复增强分支）
+
+**基于 Tauri 的 Windows 面容识别解锁软件 — 没有 Windows Hello 红外摄像头，也能刷脸解锁 Windows**
+
+[![版本](https://img.shields.io/badge/版本-0.4.1-0969DA)](UI/src-tauri/tauri.conf.json)
+![平台](https://img.shields.io/badge/平台-Windows%2010%20%7C%2011%20x64-0078D4?logo=windows&logoColor=white)
+![后端](https://img.shields.io/badge/Rust-1.85%2B-DEA584?logo=rust&logoColor=white)
+![框架](https://img.shields.io/badge/Tauri-2.x-24C4DB)
+![前端](https://img.shields.io/badge/Vue-3.x-4FC08D?logo=vuedotjs&logoColor=white)
+![识别](https://img.shields.io/badge/OpenCV-4.12.0-5C3EE8)
+![数据库](https://img.shields.io/badge/SQLite-3.x-003B57?logo=sqlite&logoColor=white)
+</div>
 
 **FaceWinUnlock-Tauri** 是一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。
 
