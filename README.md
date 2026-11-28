@@ -2,7 +2,7 @@
 
 <img src="UI/public/logo.png" width="110" alt="Logo" />
 
-# FaceWinUnlock-Tauri（0.4.x 修复增强分支）
+# FaceWinUnlock-Tauri
 
 **基于 Tauri 的 Windows 面容识别解锁软件 — 没有 Windows Hello 红外摄像头，也能刷脸解锁 Windows**
 
